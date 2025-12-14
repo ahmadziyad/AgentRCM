@@ -1,0 +1,63 @@
+[
+  {
+    "id": "state_bulletin_ca_2024_001",
+    "title": "California Insurance Bulletin 2024-001: Title Insurance Underwriting Standards",
+    "content": "The California Department of Insurance hereby issues guidance on title insurance underwriting standards effective March 1, 2024. All title insurance companies operating in California must comply with the following requirements. First, enhanced due diligence is required for all commercial properties exceeding $5 million in value. This includes verification of all liens, encumbrances, and ownership claims dating back 60 years. Second, title insurance companies must maintain errors and omissions insurance with minimum coverage of $10 million per occurrence. Third, all title searches must be conducted by licensed title examiners who have completed the state-approved certification program. Fourth, companies must implement quality control procedures that include random audits of at least 10% of all title searches conducted. Fifth, any material defects discovered during the title search must be disclosed to all parties within 48 hours of discovery. Failure to comply with these standards may result in fines up to $50,000 per violation and potential license suspension.",
+    "published_date": "2024-01-15T00:00:00Z",
+    "url": "https://insurance.ca.gov/bulletins/2024-001",
+    "metadata": {
+      "state": "CA",
+      "category": "underwriting",
+      "effective_date": "2024-03-01"
+    }
+  },
+  {
+    "id": "state_bulletin_tx_2024_003",
+    "title": "Texas Department of Insurance Bulletin 2024-003: Flood Zone Disclosure Requirements",
+    "content": "The Texas Department of Insurance announces new flood zone disclosure requirements for all title insurance policies issued after April 15, 2024. Title insurance companies must provide clear and conspicuous disclosure when a property is located in a FEMA-designated flood zone. The disclosure must appear on the first page of the title commitment and must include the specific flood zone designation (A, AE, VE, etc.), the flood insurance rate map panel number, and the effective date of the current flood map. Additionally, title companies must inform buyers of their obligation to maintain flood insurance if the property is in a Special Flood Hazard Area and the purchase involves a federally backed mortgage. The disclosure must also include contact information for the National Flood Insurance Program. Title companies that fail to provide proper flood zone disclosure may be subject to administrative penalties and must indemnify buyers for any losses resulting from inadequate disclosure.",
+    "published_date": "2024-02-01T00:00:00Z",
+    "url": "https://tdi.texas.gov/bulletins/2024-003",
+    "metadata": {
+      "state": "TX",
+      "category": "disclosure",
+      "effective_date": "2024-04-15"
+    }
+  },
+  {
+    "id": "state_bulletin_fl_2024_002",
+    "title": "Florida Office of Insurance Regulation Bulletin 2024-002: Hurricane-Related Title Defects",
+    "content": "Following the 2023 hurricane season, the Florida Office of Insurance Regulation provides guidance on handling title defects related to storm damage and property destruction. Title insurance companies must exercise heightened scrutiny when insuring properties in counties that received federal disaster declarations. Specific attention must be paid to: (1) verification that all required building permits were obtained for storm repairs and reconstruction, (2) confirmation that property boundaries were not altered by storm surge or flooding, (3) verification that all contractors' liens for repair work have been satisfied or properly bonded, and (4) confirmation that properties comply with updated flood elevation requirements. Title companies must obtain current surveys for properties where substantial storm damage occurred. For properties that were completely destroyed and rebuilt, title companies must verify compliance with all current building codes and zoning requirements. This bulletin remains in effect until December 31, 2024, and applies to all properties in the following counties: Monroe, Collier, Lee, Charlotte, Sarasota, Manatee, Pinellas, Hillsborough, Pasco, and Hernando.",
+    "published_date": "2024-01-20T00:00:00Z",
+    "url": "https://floir.com/bulletins/2024-002",
+    "metadata": {
+      "state": "FL",
+      "category": "underwriting",
+      "disaster_related": true,
+      "expiration_date": "2024-12-31"
+    }
+  },
+  {
+    "id": "state_bulletin_ny_2024_005",
+    "title": "New York Department of Financial Services Bulletin 2024-005: Cybersecurity Requirements for Title Insurance",
+    "content": "The New York Department of Financial Services announces enhanced cybersecurity requirements for all title insurance companies licensed in New York, effective June 1, 2024. All title insurance companies must implement multi-factor authentication for all systems that access or store non-public personal information. Companies must conduct annual penetration testing by qualified third-party security firms and remediate all critical and high-severity vulnerabilities within 30 days of discovery. Title companies must encrypt all personal information both in transit and at rest using industry-standard encryption protocols (minimum AES-256). Companies must maintain a comprehensive incident response plan and must notify the Department within 72 hours of discovering any cybersecurity event that affects more than 500 New York residents. All employees with access to personal information must complete cybersecurity awareness training at least annually. Title companies must designate a Chief Information Security Officer who reports directly to senior management. Failure to comply with these requirements may result in fines up to $100,000 per violation and potential license revocation.",
+    "published_date": "2024-02-10T00:00:00Z",
+    "url": "https://dfs.ny.gov/bulletins/2024-005",
+    "metadata": {
+      "state": "NY",
+      "category": "cybersecurity",
+      "effective_date": "2024-06-01"
+    }
+  },
+  {
+    "id": "state_bulletin_il_2024_001",
+    "title": "Illinois Department of Insurance Bulletin 2024-001: Cannabis-Related Property Transactions",
+    "content": "The Illinois Department of Insurance provides guidance on title insurance for properties involved in legal cannabis operations. Title insurance companies may insure properties used for licensed cannabis cultivation, processing, or retail operations in Illinois. However, title companies must verify that the cannabis operation holds all required state and local licenses and permits. Title policies for cannabis-related properties must include specific endorsements acknowledging the federal-state conflict regarding cannabis legality. Title companies must disclose to all parties that while cannabis operations are legal under Illinois law, they remain illegal under federal law, which may affect property rights, financing options, and insurability. Title companies should exercise enhanced due diligence regarding zoning compliance, as many municipalities have specific restrictions on cannabis operations. Special attention must be paid to properties that were previously used for illegal cannabis operations, as these may have environmental contamination or code violations that must be remediated. Title companies are not required to insure cannabis-related properties but may do so at their discretion with appropriate underwriting safeguards.",
+    "published_date": "2024-01-25T00:00:00Z",
+    "url": "https://insurance.illinois.gov/bulletins/2024-001",
+    "metadata": {
+      "state": "IL",
+      "category": "underwriting",
+      "special_property_type": "cannabis"
+    }
+  }
+]

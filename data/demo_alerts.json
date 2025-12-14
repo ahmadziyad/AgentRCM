@@ -1,0 +1,169 @@
+[
+  {
+    "id": "alert_b6e8a855a7cb",
+    "severity": "high",
+    "title": "Underwriting Requirements Change: California Insurance Bulletin 2024-001: Commercial Property Requirements",
+    "description": "New underwriting requirements have been issued that may affect policy issuance procedures.",
+    "source_document_id": "state_bulletin_ca_2024_001",
+    "relevant_excerpts": [
+      "Effective immediately, all commercial properties must now include additional \n            flood insurance documentation as part of the underwriting process",
+      "This is a \n            mandatory requirement for all underwriters in the state of California",
+      "All title insurance companies shall review their current underwriting guidelines \n            and update them to reflect these new requirements"
+    ],
+    "impact_areas": [
+      "underwriting",
+      "policy_issuance"
+    ],
+    "created_at": "2025-11-15 03:46:00.800530",
+    "acknowledged": false
+  },
+  {
+    "id": "alert_0bc724aa5af7",
+    "severity": "medium",
+    "title": "Policy Form Update: California Insurance Bulletin 2024-001: Commercial Property Requirements",
+    "description": "Policy forms or endorsements have been updated and may require review.",
+    "source_document_id": "state_bulletin_ca_2024_001",
+    "relevant_excerpts": [
+      "New policy forms are required for all commercial transactions"
+    ],
+    "impact_areas": [
+      "policy_forms",
+      "documentation"
+    ],
+    "created_at": "2025-11-15 03:46:00.800619",
+    "acknowledged": false
+  },
+  {
+    "id": "alert_4d817c151fcd",
+    "severity": "high",
+    "title": "Regulatory Deadline: California Insurance Bulletin 2024-001: Commercial Property Requirements",
+    "description": "A regulatory deadline has been announced that requires immediate attention.",
+    "source_document_id": "state_bulletin_ca_2024_001",
+    "relevant_excerpts": [
+      "Effective immediately, all commercial properties must now include additional \n            flood insurance documentation as part of the underwriting process",
+      "The updated \n            forms must be used no later than March 1, 2024"
+    ],
+    "impact_areas": [
+      "compliance",
+      "operations"
+    ],
+    "created_at": "2025-11-15 03:46:00.800664",
+    "acknowledged": false
+  },
+  {
+    "id": "alert_f6f944d39a31",
+    "severity": "medium",
+    "title": "Commercial Property Changes: California Insurance Bulletin 2024-001: Commercial Property Requirements",
+    "description": "Changes affecting commercial property transactions have been identified.",
+    "source_document_id": "state_bulletin_ca_2024_001",
+    "relevant_excerpts": [
+      "New policy forms are required for all commercial transactions"
+    ],
+    "impact_areas": [
+      "commercial_underwriting",
+      "risk_assessment"
+    ],
+    "created_at": "2025-11-15 03:46:00.800703",
+    "acknowledged": false
+  },
+  {
+    "id": "alert_8d0292cad74d",
+    "severity": "high",
+    "title": "Underwriting Requirements Change: ALTA Best Practices Update Q1 2024",
+    "description": "New underwriting requirements have been issued that may affect policy issuance procedures.",
+    "source_document_id": "alta_update_2024_q1",
+    "relevant_excerpts": [
+      "These changes are recommended but not mandatory at \n            this time"
+    ],
+    "impact_areas": [
+      "underwriting",
+      "policy_issuance"
+    ],
+    "created_at": "2025-11-15 03:46:01.016980",
+    "acknowledged": false
+  },
+  {
+    "id": "alert_05cf89005188",
+    "severity": "medium",
+    "title": "Residential Property Changes: ALTA Best Practices Update Q1 2024",
+    "description": "Changes affecting residential property transactions have been identified.",
+    "source_document_id": "alta_update_2024_q1",
+    "relevant_excerpts": [
+      "The American Land Title Association announces updated best practices for \n            residential property transactions",
+      "New disclosure requirements are now in \n            effect for all residential title insurance policies"
+    ],
+    "impact_areas": [
+      "residential_underwriting",
+      "consumer_protection"
+    ],
+    "created_at": "2025-11-15 03:46:01.017160",
+    "acknowledged": false
+  },
+  {
+    "id": "alert_eda5348b725c",
+    "severity": "medium",
+    "title": "Disclosure Requirements: ALTA Best Practices Update Q1 2024",
+    "description": "New disclosure or notification requirements have been established.",
+    "source_document_id": "alta_update_2024_q1",
+    "relevant_excerpts": [
+      "New disclosure requirements are now in \n            effect for all residential title insurance policies",
+      "This \n            disclosure must be provided in writing at least 3 business days before the \n            closing date",
+      "Title companies should update their documentation and train staff on the new \n            disclosure procedures"
+    ],
+    "impact_areas": [
+      "consumer_protection",
+      "documentation"
+    ],
+    "created_at": "2025-11-15 03:46:01.017296",
+    "acknowledged": false
+  },
+  {
+    "id": "alert_df1ef577e76a",
+    "severity": "high",
+    "title": "Underwriting Requirements Change: Internal Underwriting Manual Update - Risk Assessment",
+    "description": "New underwriting requirements have been issued that may affect policy issuance procedures.",
+    "source_document_id": "underwriting_manual_update_2024",
+    "relevant_excerpts": [
+      "All commercial \n            real estate transactions must now include environmental impact assessments"
+    ],
+    "impact_areas": [
+      "underwriting",
+      "policy_issuance"
+    ],
+    "created_at": "2025-11-15 03:46:01.107440",
+    "acknowledged": false
+  },
+  {
+    "id": "alert_17a26fb941d3",
+    "severity": "medium",
+    "title": "Rate or Premium Changes: Internal Underwriting Manual Update - Risk Assessment",
+    "description": "Changes to rates, premiums, or pricing structures have been announced.",
+    "source_document_id": "underwriting_manual_update_2024",
+    "relevant_excerpts": [
+      "Rate changes: Premium rates for commercial properties in flood zones will \n            increase by 15% effective April 1, 2024",
+      "Rate filing has been submitted to \n            all applicable state regulators"
+    ],
+    "impact_areas": [
+      "pricing",
+      "rate_filing"
+    ],
+    "created_at": "2025-11-15 03:46:01.107550",
+    "acknowledged": false
+  },
+  {
+    "id": "alert_46634cbeab28",
+    "severity": "high",
+    "title": "Prohibited Practices: Internal Underwriting Manual Update - Risk Assessment",
+    "description": "New prohibitions or restrictions have been issued that require immediate review.",
+    "source_document_id": "underwriting_manual_update_2024",
+    "relevant_excerpts": [
+      "Prohibited practices: Underwriters may not approve policies for properties \n            with unresolved environmental liens or pending EPA investigations"
+    ],
+    "impact_areas": [
+      "compliance",
+      "risk_management"
+    ],
+    "created_at": "2025-11-15 03:46:01.107592",
+    "acknowledged": false
+  }
+]

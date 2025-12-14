@@ -1,0 +1,26 @@
+embedding_model: all-MiniLM-L6-v2
+vector_db_path: ./data/chroma
+chunk_size: 512
+chunk_overlap: 50
+alert_threshold: 0.7
+document_sources:
+  - source_type: state_bulletin
+    enabled: true
+    check_interval_hours: 24
+    config:
+      states:
+        - CA
+        - TX
+        - NY
+        - FL
+      data_path: data/samples/state_bulletins
+  - source_type: alta
+    enabled: true
+    check_interval_hours: 24
+    config:
+      data_path: data/samples/alta_updates
+  - source_type: underwriting_manual
+    enabled: true
+    check_interval_hours: 168
+    config:
+      data_path: data/samples/underwriting_manuals

@@ -1,0 +1,41 @@
+[
+  {
+    "id": "underwriting_manual_section_3_1",
+    "title": "Underwriting Manual Section 3.1: Commercial Property Underwriting Standards",
+    "content": "This section establishes the underwriting standards for commercial property title insurance policies. Commercial properties are defined as any non-residential property or residential properties with more than four units. Enhanced underwriting procedures are required for all commercial properties with a policy amount exceeding $2 million. For commercial properties, underwriters must obtain and review: (1) a current survey prepared by a licensed surveyor within the past 12 months, (2) copies of all leases affecting the property, including ground leases and tenant leases, (3) verification of zoning compliance and confirmation that the current use is a permitted use, (4) environmental assessment reports for properties with potential environmental concerns, (5) verification that all required certificates of occupancy have been issued, and (6) review of all easements, covenants, and restrictions affecting the property. Special attention must be paid to access issues, including verification of legal access to public roads and adequacy of access for the property's intended use. For properties with multiple buildings or phases, underwriters must verify that all buildings are located within the legal boundaries of the insured property. Underwriters should require additional documentation for properties with complex ownership structures, including partnerships, limited liability companies, or real estate investment trusts. All commercial underwriting decisions must be documented in the underwriting file, including the rationale for any exceptions to standard requirements. Commercial policies with amounts exceeding $10 million require approval from the Senior Underwriting Committee.",
+    "published_date": "2023-06-01T00:00:00Z",
+    "url": null,
+    "metadata": {
+      "section": "3.1",
+      "category": "commercial_underwriting",
+      "internal_document": true,
+      "last_updated": "2023-06-01"
+    }
+  },
+  {
+    "id": "underwriting_manual_section_5_2",
+    "title": "Underwriting Manual Section 5.2: Handling Liens and Encumbrances",
+    "content": "This section provides guidance on identifying, evaluating, and resolving liens and encumbrances affecting insured properties. Underwriters must conduct thorough searches to identify all liens and encumbrances, including: judgment liens, tax liens (federal, state, and local), mechanics' liens and materialmen's liens, mortgage liens, UCC fixture filings, homeowners association liens, and utility liens. All liens must be listed as exceptions to coverage unless they are being paid off at closing or are otherwise resolved. For liens being paid at closing, underwriters must obtain payoff statements and verify that payoff amounts are sufficient to release the liens. Payoff statements must be current (dated within 30 days of closing) and must include per diem interest charges. Underwriters must ensure that sufficient funds are available at closing to pay all liens in full. For federal tax liens, underwriters must follow IRS procedures for lien release and must allow adequate time for the IRS to process the release (typically 30-45 days). State tax liens must be handled according to the specific procedures of each state. Mechanics' liens require special attention, as they may have priority over previously recorded mortgages depending on state law. Underwriters must verify the validity of mechanics' liens and determine their priority. For properties under construction or recently completed, underwriters should require an affidavit from the owner stating that all contractors and suppliers have been paid, along with lien waivers from all contractors and major suppliers. Judgment liens must be researched carefully to determine whether they attach to the subject property. Underwriters should verify the identity of the judgment debtor and confirm that the judgment is against the current property owner. For properties in homeowners associations, underwriters must obtain an estoppel letter from the association showing the status of assessments and any liens for unpaid assessments.",
+    "published_date": "2023-06-01T00:00:00Z",
+    "url": null,
+    "metadata": {
+      "section": "5.2",
+      "category": "liens_encumbrances",
+      "internal_document": true,
+      "last_updated": "2023-06-01"
+    }
+  },
+  {
+    "id": "underwriting_manual_section_7_4",
+    "title": "Underwriting Manual Section 7.4: Fraud Prevention and Detection",
+    "content": "This section establishes procedures for preventing and detecting fraud in title insurance transactions. Title insurance fraud can take many forms, including seller impersonation, forged documents, fraudulent payoff statements, and wire transfer fraud. Underwriters must be vigilant for red flags that may indicate fraud, including: transactions involving parties who are difficult to contact or who refuse to meet in person, requests for expedited closings without adequate explanation, unusual or suspicious identification documents, significant discrepancies between the purchase price and the property's apparent value, sellers who claim to have recently inherited the property or acquired it through a quitclaim deed, and requests to wire funds to accounts in foreign countries or to accounts that don't match the seller's name. For all transactions, underwriters must verify the identity of all parties using government-issued photo identification. For high-risk transactions, underwriters should require additional identity verification, such as verification of Social Security numbers or credit reports. Underwriters must verify that sellers have legal authority to convey the property by reviewing the chain of title and confirming that the seller is the current record owner. For transactions involving powers of attorney, underwriters must carefully review the power of attorney document to verify that it grants authority for real estate transactions and that it has not been revoked. Underwriters should be particularly cautious with transactions involving properties that have recently changed hands, especially if the prior transfer was by quitclaim deed or if the prior owner is deceased. Wire transfer fraud has become increasingly common, and underwriters must implement strict procedures for verifying wire transfer instructions. All wire transfer instructions must be verified through a phone call to a known phone number (not a number provided in an email), and any changes to wire transfer instructions must be verified through multiple channels. Underwriters should provide wire fraud warnings to all parties and should implement security procedures for outgoing wire transfers. Any suspected fraud must be reported immediately to the Fraud Prevention Department and to appropriate law enforcement authorities. Underwriters should document all fraud prevention measures taken in the underwriting file.",
+    "published_date": "2023-06-01T00:00:00Z",
+    "url": null,
+    "metadata": {
+      "section": "7.4",
+      "category": "fraud_prevention",
+      "internal_document": true,
+      "last_updated": "2023-06-01"
+    }
+  }
+]
